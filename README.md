@@ -10,7 +10,7 @@ Platform badges: <img src="assets/badges/macos.svg" alt="macOS"> <img src="asset
 
 Badges identify verified desktop app availability. Native and cross-platform desktop apps are welcome, including apps that use cloud AI services. A desktop app does not have to run its models offline. Hardware, operating-system versions, and plan requirements vary by product.
 
-Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
+Latest entry review: **2026-12-02** · **41 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
 
 ## Contents
 
@@ -195,6 +195,10 @@ Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS su
 <tr>
 <td width="64"><img src="assets/icons/goose.png" width="48" height="48" alt="Goose icon"></td>
 <td><strong><a href="https://github.com/aaif-goose/goose">Goose</a></strong><br><sub>Extensible desktop agent that edits files, executes tasks, and connects models to external tools. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"> <img src="assets/badges/linux.svg" alt="Linux"></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="assets/icons/sahkarmi.png" width="48" height="48" alt="Sahkarmi icon"></td>
+<td><strong><a href="https://sahkarmi.site">Sahkarmi</a></strong><br><sub>Open-source AI coworker desktop workspace with a built-in browser, permission-based desktop control, and an approvals inbox. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
 </tr>
 </table>
 

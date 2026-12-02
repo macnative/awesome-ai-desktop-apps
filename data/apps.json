@@ -479,6 +479,20 @@
     "evidence": "Current AAIF repository, formerly block/goose; README documents desktop installers and CLI setup for the supported systems. [Release v1.53.0](https://github.com/aaif-goose/goose/releases/tag/v1.53.0) published 2026-10-02. [User report](https://github.com/aaif-goose/goose/issues/12655) documents real product use or feature requests."
   },
   {
+    "name": "Sahkarmi",
+    "url": "https://sahkarmi.site",
+    "icon": "assets/icons/sahkarmi.png",
+    "description": "Open-source AI coworker desktop workspace with a built-in browser, permission-based desktop control, and an approvals inbox",
+    "category": "Agents and Automation",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "verified": "2026-12-02",
+    "source": "https://github.com/ganguydhrubo/Sahkarmi",
+    "evidence": "Official site, Microsoft Store listing (9PD6BP3NGVST), and GitHub Releases provide Windows x64 and macOS ARM64/Intel installers with SHA256 checksums. [Release v0.37.0](https://github.com/ganguydhrubo/Sahkarmi/releases/tag/v0.37.0) published 2026-11-27. Privacy policy published at sahkarmi.site/privacy.html; external model providers require separate user accounts or bundled OpenCode free endpoints. [Community thread](https://old.reddit.com/r/AI_Agents/comments/1y7g4nv/free_windows_ai_assistant_with_full_desktop/) documents public user comparison alongside similar desktop assistants."
+  },
+  {
     "name": "Craft",
     "url": "https://www.craft.do",
     "icon": "assets/icons/craft.png",
