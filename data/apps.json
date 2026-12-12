@@ -479,6 +479,21 @@
     "evidence": "Current AAIF repository, formerly block/goose; README documents desktop installers and CLI setup for the supported systems. [Release v1.53.0](https://github.com/aaif-goose/goose/releases/tag/v1.53.0) published 2026-10-02. [User report](https://github.com/aaif-goose/goose/issues/12655) documents real product use or feature requests."
   },
   {
+    "name": "Minotauris",
+    "url": "https://www.minotauris.app/",
+    "icon": "assets/icons/minotauris.png",
+    "description": "Desktop agent that works in your own apps, files and browser, with extensions that add tools, views and routines",
+    "category": "Agents and Automation",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "verified": "2026-12-12",
+    "source": "https://www.minotauris.app/download",
+    "evidence": "Official installers for macOS (Apple silicon and Intel DMG), Windows 10 or later (x64 installer) and Linux x86_64 (AppImage), all linked from the download page; release 0.30.15 dated 2026-12-11 on the release host. The user supplies a model provider key. The macOS build is not notarized, so the first launch needs the Open Anyway step that the download page describes."
+  },
+  {
     "name": "Craft",
     "url": "https://www.craft.do",
     "icon": "assets/icons/craft.png",
