@@ -507,6 +507,20 @@
     "evidence": "Official [download](https://www.granola.ai/download), Windows and iOS announcements, and product customer stories. [Service maintenance history](https://status.granola.ai/history) records Mac/Windows transcription support on 2026-08-04 and a resolved incident on 2026-09-04; hosted service, not offline transcription."
   },
   {
+    "name": "Knovum",
+    "url": "https://knovum.app",
+    "icon": "assets/icons/knovum.png",
+    "description": "Local-first canvas that transcribes recordings, OCRs scans and searches notes on your machine, with hits citing the page or audio second and a loopback MCP server for assistants",
+    "category": "Productivity and Knowledge",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "verified": "2026-12-16",
+    "source": "https://github.com/madebyzan/knovum/releases/tag/v0.6.1",
+    "evidence": "Official [release v0.6.1](https://github.com/madebyzan/knovum/releases/tag/v0.6.1) published 2026-12-15 ships Apple silicon and Intel macOS DMGs plus a Windows x64 installer, with 47 installer downloads at review time. [User report](https://github.com/madebyzan/knovum/issues/318) documents importing a PDF onto the canvas. MIT and free; answers need a model the user configures, and release builds send one anonymous launch event per day unless switched off."
+  },
+  {
     "name": "Notion AI",
     "url": "https://www.notion.com/product/ai",
     "icon": "assets/icons/notion-ai.png",
