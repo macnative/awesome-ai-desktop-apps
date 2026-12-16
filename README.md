@@ -10,7 +10,7 @@ Platform badges: <img src="assets/badges/macos.svg" alt="macOS"> <img src="asset
 
 Badges identify verified desktop app availability. Native and cross-platform desktop apps are welcome, including apps that use cloud AI services. A desktop app does not have to run its models offline. Hardware, operating-system versions, and plan requirements vary by product.
 
-Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
+Latest entry review: **2026-12-16** · **41 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
 
 ## Contents
 
@@ -208,6 +208,10 @@ Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS su
 <tr>
 <td width="64"><img src="assets/icons/granola.png" width="48" height="48" alt="Granola icon"></td>
 <td><strong><a href="https://www.granola.ai">Granola</a></strong><br><sub>Meeting notepad that combines your notes with transcription and turns conversations into searchable summaries. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="assets/icons/knovum.png" width="48" height="48" alt="Knovum icon"></td>
+<td><strong><a href="https://knovum.app">Knovum</a></strong><br><sub>Local-first canvas that transcribes recordings, OCRs scans and searches notes on your machine, with hits citing the page or audio second and a loopback MCP server for assistants. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="assets/icons/notion-ai.png" width="48" height="48" alt="Notion AI icon"></td>
