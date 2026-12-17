@@ -479,6 +479,20 @@
     "evidence": "Current AAIF repository, formerly block/goose; README documents desktop installers and CLI setup for the supported systems. [Release v1.53.0](https://github.com/aaif-goose/goose/releases/tag/v1.53.0) published 2026-10-02. [User report](https://github.com/aaif-goose/goose/issues/12655) documents real product use or feature requests."
   },
   {
+    "name": "Orkas",
+    "url": "https://orkas.ai/",
+    "icon": "assets/icons/orkas.png",
+    "description": "Local-first desktop workspace where a Commander turns a goal into tasks and coordinates specialist agents for research, documents, presentations, and coding",
+    "category": "Agents and Automation",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "verified": "2026-12-17",
+    "source": "https://orkas.ai/download/",
+    "evidence": "Official download page lists Mac and Windows installers. The public v2026.12.11 release supplies DMG and EXE builds; model usage and hosted services may cost extra."
+  },
+  {
     "name": "Craft",
     "url": "https://www.craft.do",
     "icon": "assets/icons/craft.png",
