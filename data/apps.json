@@ -479,6 +479,20 @@
     "evidence": "Current AAIF repository, formerly block/goose; README documents desktop installers and CLI setup for the supported systems. [Release v1.53.0](https://github.com/aaif-goose/goose/releases/tag/v1.53.0) published 2026-10-02. [User report](https://github.com/aaif-goose/goose/issues/12655) documents real product use or feature requests."
   },
   {
+    "name": "AiBOX",
+    "url": "https://aibox.im/",
+    "icon": "assets/icons/aibox.png",
+    "description": "Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on Windows and macOS",
+    "category": "Productivity and Knowledge",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "verified": "2026-12-24",
+    "source": "https://aibox.im/en/download/",
+    "evidence": "Official download page lists Windows x64 (.exe) and macOS 12+ Intel/Apple Silicon (.dmg) installers; public release history at [aibox-releases](https://github.com/imAiBOX/aibox-releases) and plugin catalog at [aibox-registry](https://github.com/imAiBOX/aibox-registry) are publicly available."
+  },
+  {
     "name": "Craft",
     "url": "https://www.craft.do",
     "icon": "assets/icons/craft.png",
