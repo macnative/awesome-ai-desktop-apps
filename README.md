@@ -10,7 +10,7 @@ Platform badges: <img src="assets/badges/macos.svg" alt="macOS"> <img src="asset
 
 Badges identify verified desktop app availability. Native and cross-platform desktop apps are welcome, including apps that use cloud AI services. A desktop app does not have to run its models offline. Hardware, operating-system versions, and plan requirements vary by product.
 
-Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
+Latest entry review: **2026-12-24** · **41 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
 
 ## Contents
 
@@ -201,6 +201,10 @@ Latest entry review: **2026-10-03** · **40 desktop apps** · **40 with macOS su
 ## Productivity and Knowledge
 
 <table>
+<tr>
+<td width="64"><img src="assets/icons/aibox.png" width="48" height="48" alt="AiBOX icon"></td>
+<td><strong><a href="https://aibox.im/">AiBOX</a></strong><br><sub>Portable single-file installer that downloads, verifies, and configures 48 desktop AI apps on Windows and macOS. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
+</tr>
 <tr>
 <td width="64"><img src="assets/icons/craft.png" width="48" height="48" alt="Craft icon"></td>
 <td><strong><a href="https://www.craft.do">Craft</a></strong><br><sub>Document and notes workspace with an AI assistant for writing and working with knowledge. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
