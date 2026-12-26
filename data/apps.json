@@ -309,8 +309,7 @@
     "source": "https://github.com/cjpais/Handy",
     "evidence": "README documents offline recognition, downloadable speech models, global shortcuts, and Mac installation through a DMG or Homebrew. [Release v0.9.8](https://github.com/cjpais/Handy/releases/tag/v0.9.8) published 2026-10-03. [User report](https://github.com/cjpais/Handy/issues/2198) documents real product use or feature requests."
   },
-  {
-    "name": "MacWhisper",
+{     "name": "HearYou Voice",     "url": "https://gethearyou.com",     "icon": "assets/icons/hearyou-voice.png",     "description": "Offline dictation for Windows 10/11. Hold or double-tap Ctrl+Win in any app and speech in English or Hebrew (including mixed) is typed at the cursor. Runs 100% locally, no audio sent to the cloud.",     "category": "Audio Voice and Transcription",     "platforms": [       "windows"     ],     "verified": "2026-12-27",     "source": "https://gethearyou.com",     "evidence": "Official site offers a Windows 10/11 download; free 14-day / 20,000-word trial, then a one-time paid license. Proprietary, not open source. Speech recognition runs locally on the PC."   },   {     "name": "MacWhisper",
     "url": "https://www.macwhisper.com",
     "icon": "assets/icons/macwhisper.png",
     "description": "Mac transcription app for turning recordings into searchable and editable text",
