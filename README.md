@@ -139,6 +139,10 @@ Latest entry review: **2026-12-26** · **42 desktop apps** · **41 with macOS su
 <td><strong><a href="https://github.com/cjpais/Handy">Handy</a></strong><br><sub>Local speech-to-text app that pastes dictated text into the active application through a keyboard shortcut. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"> <img src="assets/badges/linux.svg" alt="Linux"></sub></td>
 </tr>
 <tr>
+<td width="64"></td>
+<td><strong><a href="https://gethearyou.com">HearYou Voice</a></strong><br><sub>Offline dictation app for Windows that types spoken English or Hebrew at the cursor in any app. <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="assets/icons/macwhisper.png" width="48" height="48" alt="MacWhisper icon"></td>
 <td><strong><a href="https://www.macwhisper.com">MacWhisper</a></strong><br><sub>Mac transcription app for turning recordings into searchable and editable text. <img src="assets/badges/macos.svg" alt="macOS"></sub></td>
 </tr>
