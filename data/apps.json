@@ -322,18 +322,8 @@
     "source": "https://gethearyou.com",
     "evidence": "Official site offers a Windows 10/11 download; free 14-day / 20,000-word trial, then a one-time paid license. Proprietary, not open source. Speech recognition runs locally on the PC."
   },
-
-
-
-
-
-
-
-
-
-
-
-
+  {
+    "name": "MacWhisper",
     "url": "https://www.macwhisper.com",
     "icon": "assets/icons/macwhisper.png",
     "description": "Mac transcription app for turning recordings into searchable and editable text",
