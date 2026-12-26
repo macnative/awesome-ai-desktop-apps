@@ -10,7 +10,7 @@ Platform badges: <img src="assets/badges/macos.svg" alt="macOS"> <img src="asset
 
 Badges identify verified desktop app availability. Native and cross-platform desktop apps are welcome, including apps that use cloud AI services. A desktop app does not have to run its models offline. Hardware, operating-system versions, and plan requirements vary by product.
 
-Latest entry review: **2026-12-17** · **41 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
+Latest entry review: **2026-12-26** · **42 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
 
 ## Contents
 
@@ -195,6 +195,10 @@ Latest entry review: **2026-12-17** · **41 desktop apps** · **41 with macOS su
 <tr>
 <td width="64"><img src="assets/icons/goose.png" width="48" height="48" alt="Goose icon"></td>
 <td><strong><a href="https://github.com/aaif-goose/goose">Goose</a></strong><br><sub>Extensible desktop agent that edits files, executes tasks, and connects models to external tools. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"> <img src="assets/badges/linux.svg" alt="Linux"></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="assets/icons/nothing.png" width="48" height="48" alt="Nothing icon"></td>
+<td><strong><a href="https://navdeesh-official.github.io/Nothing/">Nothing</a></strong><br><sub>Native Windows desktop AI combining local GGUF chat, a Hugging Face model library, offline Whisper speech, document Q&amp;A, Office export, image generation, Computer Use, and MCP. <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="assets/icons/orkas.png" width="48" height="48" alt="Orkas icon"></td>
