@@ -479,6 +479,19 @@
     "evidence": "Current AAIF repository, formerly block/goose; README documents desktop installers and CLI setup for the supported systems. [Release v1.53.0](https://github.com/aaif-goose/goose/releases/tag/v1.53.0) published 2026-10-02. [User report](https://github.com/aaif-goose/goose/issues/12655) documents real product use or feature requests."
   },
   {
+    "name": "Nothing",
+    "url": "https://navdeesh-official.github.io/Nothing/",
+    "icon": "assets/icons/nothing.png",
+    "description": "Native Windows desktop AI combining local GGUF chat, a Hugging Face model library, offline Whisper speech, document Q&A, Office export, image generation, Computer Use, and MCP",
+    "category": "Agents and Automation",
+    "platforms": [
+      "windows"
+    ],
+    "verified": "2026-12-26",
+    "source": "https://github.com/Navdeesh-Official/Nothing/releases/latest",
+    "evidence": "Official Windows installer and portable ZIP archives in [GitHub Releases](https://github.com/Navdeesh-Official/Nothing/releases/latest) (MIT license, actively updated as of 2026-12-26); supports local llama.cpp models, optional ChatGPT OAuth PKCE, or user-supplied provider API keys."
+  },
+  {
     "name": "Orkas",
     "url": "https://orkas.ai/",
     "icon": "assets/icons/orkas.png",
