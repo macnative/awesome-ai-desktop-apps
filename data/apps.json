@@ -266,6 +266,21 @@
     "evidence": "Official source repository links the Mac/iOS app; [release v26.0928.0](https://github.com/drawthingsai/draw-things-community/releases/tag/v26.0928.0) dated 2026-09-28. [App Store listing](https://apps.apple.com/us/app/draw-things-offline-ai-art/id6444050820) has user reviews. Local creation and optional cloud services have different requirements."
   },
   {
+    "name": "MartLLM",
+    "url": "https://martllm.com/download",
+    "icon": "assets/icons/martllm.png",
+    "description": "Desktop agent app that turns plain-language requests into pictures, videos, music, files, and websites, with cloud models billed from a prepaid account balance",
+    "category": "Image and Video Generation",
+    "platforms": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "verified": "2026-12-30",
+    "source": "https://github.com/AL-Global-Org/martllm/releases/tag/v0.1.2",
+    "evidence": "Official [release v0.1.2](https://github.com/AL-Global-Org/martllm/releases/tag/v0.1.2) published 2026-12-30 with Mac Apple Silicon and Intel DMG builds, a Windows x64 installer, and Linux x86_64 and arm64 AppImages, all linked from the [official download page](https://martllm.com/download); the app updates itself. Free app; models are cloud-hosted and billed per use from a prepaid MartLLM balance, so a MartLLM account is required."
+  },
+  {
     "name": "Buzz",
     "url": "https://github.com/chidiwilliams/buzz",
     "icon": "assets/icons/buzz.png",
