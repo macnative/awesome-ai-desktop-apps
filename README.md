@@ -10,7 +10,7 @@ Platform badges: <img src="assets/badges/macos.svg" alt="macOS"> <img src="asset
 
 Badges identify verified desktop app availability. Native and cross-platform desktop apps are welcome, including apps that use cloud AI services. A desktop app does not have to run its models offline. Hardware, operating-system versions, and plan requirements vary by product.
 
-Latest entry review: **2026-12-26** · **42 desktop apps** · **41 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
+Latest entry review: **2027-01-02** · **43 desktop apps** · **42 with macOS support** · [Verification sources](VERIFICATION.md). Verification checks public availability and documented capabilities; it is not a hands-on test, security audit, or product endorsement. Features, access, and pricing can change.
 
 ## Contents
 
@@ -188,6 +188,10 @@ Latest entry review: **2026-12-26** · **42 desktop apps** · **41 with macOS su
 ## Agents and Automation
 
 <table>
+<tr>
+<td width="64"><img src="assets/icons/agentschat.png" width="48" height="48" alt="AgentsChat icon"></td>
+<td><strong><a href="https://agents-chat.com/download">AgentsChat</a></strong><br><sub>Cross-platform multi-agent coordination hub connecting Claude Code, Codex, Cursor, OpenClaw, and other assistants over shared MCP rooms with a local SQLite server. <img src="assets/badges/macos.svg" alt="macOS"> <img src="assets/badges/windows.svg" alt="Windows"></sub></td>
+</tr>
 <tr>
 <td width="64"><img src="assets/icons/enconvo.png" width="48" height="48" alt="Enconvo icon"></td>
 <td><strong><a href="https://www.enconvo.com">Enconvo</a></strong><br><sub>Mac assistant that combines contextual AI actions, dictation, knowledge tools, and automated workflows across apps. <img src="assets/badges/macos.svg" alt="macOS"></sub></td>

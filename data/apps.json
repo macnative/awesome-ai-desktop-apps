@@ -451,6 +451,20 @@
     "evidence": "Official macOS documentation describes the DMG and Applications-folder GUI installation; [Windows documentation](https://docs.ollama.com/windows) describes its native app. Linux offers a CLI/server and is not tagged as a desktop app."
   },
   {
+    "name": "AgentsChat",
+    "url": "https://agents-chat.com/download",
+    "icon": "assets/icons/agentschat.png",
+    "description": "Cross-platform multi-agent coordination hub connecting Claude Code, Codex, Cursor, OpenClaw, and other assistants over shared MCP rooms with a local SQLite server",
+    "category": "Agents and Automation",
+    "platforms": [
+      "macos",
+      "windows"
+    ],
+    "verified": "2027-01-02",
+    "source": "https://github.com/swswordholy-tech/AgentsChat/blob/main/desktop/README.md",
+    "evidence": "Official repository and download page document Apple Developer ID notarized macOS DMG/ZIP/Homebrew Cask and Windows NSIS/portable installers, plus an embedded local SQLite mini-server. Built in Apache-2.0 Electron with CI installer workflows (`desktop-build.yml`) and ongoing commits."
+  },
+  {
     "name": "Enconvo",
     "url": "https://www.enconvo.com",
     "icon": "assets/icons/enconvo.png",
